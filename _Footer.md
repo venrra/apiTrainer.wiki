@@ -1,3 +1,2 @@
-[ApiTrainer](https://github.com/venrra/apiTrainer)
-
-[venrra](https://github.com/venrra)
+[ApiTrainer](https://github.com/venrra/apiTrainer) in github
+[Venrra](https://github.com/venrra) in github
